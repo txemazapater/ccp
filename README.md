@@ -16,10 +16,8 @@ The project is implementation-agnostic. It does not currently define a transport
 | --- | --- | --- |
 | [CCP-000](docs/CCP-000-Project-Charter.md) | Project Charter | Draft |
 | [CCP-001](docs/CCP-001-Motivation.md) | Motivation | Draft |
-| [CCP-002](docs/CCP-002-Problem-Statement.md) | Problem Statement | Draft |
-| [CCP-003](docs/CCP-003-Terminology.md) | Terminology | Draft |
-| [CCP-004](docs/CCP-004-Design-Principles.md) | Design Principles | Draft |
-| [Roadmap](docs/ROADMAP.md) | Project Roadmap | Draft |
+| [CCP-002](docs/CCP-002-Foundations.md) | Foundations | Draft |
+| [Current status](docs/STATUS.md) | Current Project Status | Working document |
 
 ## Scope
 
@@ -50,4 +48,4 @@ Normative project documents are written in English. Discussion and supporting ma
 
 ## License
 
-Licensing terms have not yet been selected.
+Source code is licensed under the Apache License 2.0. Documentation is licensed under CC BY 4.0. See [LICENSE](LICENSE) for details.
